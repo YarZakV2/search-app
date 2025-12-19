@@ -1,0 +1,20 @@
+body {
+  padding: 20px;
+  font-family: sans-serif;
+}
+
+.search-form {
+  margin-bottom: 20px;
+}
+
+.results {
+  padding: 0;
+  list-style: none;
+}
+
+.result-item {
+  border: 1px solid #ccc;
+  margin-bottom: 10px;
+  padding: 10px;
+}
+/*# sourceMappingURL=search-app.aa436662.css.map */
